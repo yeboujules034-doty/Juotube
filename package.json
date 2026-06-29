@@ -1,5 +1,6 @@
+"name": "juotube",
 {
-  "name": "my-project",
+  "name": "Juotube",
   "version": "0.1.0",
   "private": true,
   "scripts": {
