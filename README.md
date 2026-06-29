@@ -16,7 +16,9 @@ First, run the development server:
 npm run dev
 # or
 yarn dev
-# or
+# ornpm run dev
+npm run dev
+npm install
 pnpm dev
 ```
 
