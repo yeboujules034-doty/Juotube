@@ -1,12 +1,20 @@
 {
-  "name": "juotube",
-  "version": "1.0.0",
+  "name": "mon-projet-nextjs",
+  "version": "0.1.0",
+  "private": true,
   "scripts": {
-    "build": "next build"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
   },
   "dependencies": {
     "next": "latest",
     "react": "latest",
     "react-dom": "latest"
+  },
+  "devDependencies": {
+    "eslint": "latest",
+    "eslint-config-next": "latest"
   }
-}
+  }
