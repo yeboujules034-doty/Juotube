@@ -1,3 +1,12 @@
 {
-  "name": "juotube"
+  "name": "juotube",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "next build"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  }
 }
